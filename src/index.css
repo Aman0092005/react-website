@@ -1,0 +1,127 @@
+
+
+/* INITIAL CONFIGURATION */
+html{
+    /* initial size is 10px */
+    font-size: 62.5%;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* #root{
+    width: 100%;
+} */
+
+
+body{
+    overflow-x: hidden;
+}
+
+
+/* COMMON USE STYLES */
+.section-size{
+    max-width: 130rem;
+    padding: 1.6rem;
+    margin: 0 auto;
+}
+
+
+
+
+/* MEDIA QUERIES */
+
+@media(max-width:1450px){
+    html{
+        font-size: 56.25%;
+    }
+}
+
+@media(max-width:1386px){
+    html{
+        font-size: 50%;
+    }
+    .section-size{
+        padding: 1.6rem;
+    }
+}
+
+@media(max-width:1234px){
+    html{
+        font-size: 43.75%;
+    }
+}
+
+@media(max-width:1084px){
+    html{
+        font-size: 37.5%;
+    }
+}
+
+@media(max-width:927px){
+    html{
+        font-size: 31.25%;
+    }
+}
+
+@media(max-width:773px){
+    html{
+        font-size: 25%;
+    }
+} 
+
+
+
+@media(max-width: 620px){
+    #bigThread{
+        width: 100rem;
+    }
+    #mediumThread{
+    width: 50rem;
+    left: 50%;
+    top: -60%;
+    }
+}
+
+@media(max-width: 491px){
+    #bigThread{
+        display: none;
+    }
+    #mediumThread{
+        display: none;
+    }
+}
+
+@media(max-width: 491px){
+    html{
+        font-size: 20%;
+    }
+}
+
+@media(max-width: 354px){
+    html{
+        font-size: 18%;
+    }
+}
+
+@media(max-width: 317px){
+    html{
+        font-size: 16%;
+    }
+}
+
+@media(max-width: 300px){
+    html{
+        font-size: 10%;
+    }
+}
+
+@media(max-width: 246px){
+    html{
+        font-size: 6%;
+    }
+}

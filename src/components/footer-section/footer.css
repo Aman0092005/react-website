@@ -1,0 +1,119 @@
+
+/* SUBSCRIBE SECTION */
+
+.footer-section{
+    background-color: #D7EEDD;
+    margin-top: 5.6rem;
+}
+
+.footer-section-subscribe-container{
+    max-width: 130rem;
+    margin: 0 auto;
+    text-align: center;
+    padding: 7.8rem;
+    border-bottom: 1px solid #222;
+}
+
+.footer-section-subscribe-container h3{
+    font-family: "Roboto", sans-serif;
+    font-size: 3.6rem;
+    font-weight: 500;
+    letter-spacing: 0.4px;
+    line-height: 1;
+    word-spacing: 1px;
+}
+
+.footer-section-subscribe-container p{
+    font-family: "Roboto", sans-serif;
+    font-size: 1.4rem;
+    margin-top: 1.6rem;
+}
+
+.footer-section-subscribe-container button{
+    font-family: "Roboto", sans-serif;
+    font-size: 1.6rem;
+    padding: 0.6rem 1rem;
+    margin-top: 1.6rem;
+    border-radius: 1.6rem;
+    color: #fff;
+    background-color: black;
+    transition: background-color 0.2s ease;
+}
+.footer-section-subscribe-container button:hover{
+    background-color: rgba(0, 0, 0, 0.671);
+}
+
+
+
+/* LINK SECTION */
+.footer-section-link-container{
+    max-width: 130rem;
+    margin: 0 auto;
+    padding: 6.4rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-section-link-container h4{
+    font-family: "Roboto", sans-serif;
+    font-size: 1.6rem;
+    font-weight: 400;
+    letter-spacing: 0.1px;
+}
+
+
+
+/* FOOTER LINK */
+.footer-section-link-container .footer-link{
+    max-width: 12rem;
+    line-height: 1.5;
+}
+.footer-link a{
+    font-family: "Roboto", sans-serif;
+    text-decoration: none;
+    color: #222;
+    font-size: 1.2rem;
+}
+
+.g-4{
+    margin-top: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+}
+
+.footer-complete{
+    padding: 3.2rem;
+    text-align: center;
+}
+
+
+
+
+/* ABSOLUTE DESIGNS */
+.footer-section{
+    position: relative;
+}
+.footer-section .arrow-img-1{
+    position: absolute;
+    height: 7rem;
+    left: 47%;
+}
+.footer-section .arrow-img-2{
+    position: absolute;
+    height: 7rem;
+    left: 44%;
+}
+.footer-section .arrow-img-1 img, .footer-section .arrow-img-2 img{
+    height: 100%;
+}
+
+.footer-section .half-img{
+    position: absolute;
+    height: 11rem;
+    right: 25%;
+    top: 10rem;
+}
+.footer-section .half-img img{
+    height: 100%;
+}
